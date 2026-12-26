@@ -9,7 +9,7 @@ tags:
 
 <iframe border="0" marginwidth="0" marginheight="0" src="https://dontpanic92.github.io/embedded-netease-music-player/embedded-netease-music-player.html?27927284" width="530" style="display:block;width:100%;max-width:530px;box-sizing:border-box" title="文章配乐播放器" height="96" frameborder="no"></iframe>
 
-**这首歌，送给一座城市，也送给某个人，也送给你。**
+**这首歌，送给一座城市，送给某个人，也送给你。**
 
 ![img](/images/Daily/RevisitGuangzhou1.jpg)
 
