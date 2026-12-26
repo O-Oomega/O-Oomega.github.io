@@ -7,7 +7,7 @@ tags:
 - 日常
 ---
 
-[♫ 王力宏《依然爱你》 · 网易云音乐](https://music.163.com/#/search/m/?s=%E7%8E%8B%E5%8A%9B%E5%AE%8F%20%E4%BE%9D%E7%84%B6%E7%88%B1%E4%BD%A0&type=1)
+<iframe border="0" marginwidth="0" marginheight="0" src="https://dontpanic92.github.io/embedded-netease-music-player/embedded-netease-music-player.html?27927284" width="530" height="96" frameborder="no"></iframe>
 
 ![img](/images/Daily/RevisitGuangzhou1.jpg)
 
