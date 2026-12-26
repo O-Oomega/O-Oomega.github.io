@@ -7,7 +7,7 @@ tags:
 - 日常
 ---
 
-<iframe border="0" marginwidth="0" marginheight="0" src="https://dontpanic92.github.io/embedded-netease-music-player/embedded-netease-music-player.html?27927284" width="530" height="96" frameborder="no"></iframe>
+<iframe border="0" marginwidth="0" marginheight="0" src="https://dontpanic92.github.io/embedded-netease-music-player/embedded-netease-music-player.html?27927284" width="530" style="display:block;width:100%;max-width:530px;box-sizing:border-box" title="文章配乐播放器" height="96" frameborder="no"></iframe>
 
 ![img](/images/Daily/RevisitGuangzhou1.jpg)
 
