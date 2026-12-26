@@ -9,6 +9,8 @@ tags:
 
 <iframe border="0" marginwidth="0" marginheight="0" src="https://dontpanic92.github.io/embedded-netease-music-player/embedded-netease-music-player.html?27927284" width="530" style="display:block;width:100%;max-width:530px;box-sizing:border-box" title="文章配乐播放器" height="96" frameborder="no"></iframe>
 
+**这首歌，送给一座城市，也送给某个人，也送给你。**
+
 ![img](/images/Daily/RevisitGuangzhou1.jpg)
 
 回想上一次来广州，已经是三年前了。
@@ -21,7 +23,7 @@ tags:
 
 刚刚从土木转行到计算机，我却依旧还是很迷茫。我算是运气好的，在计算机科班出身的同学们都很难找到工作的情况下，作为一个土木的学生我，能去做程序员，还能混到一口饭吃。
 
-说来也奇怪，明明当初执意要转行的是我自己，可有时候回过头来想想，我又觉得，似乎不是我选择了这条路，而是这条路选择了我。
+说来也奇怪，明明当初执意要转行的是我自己，可有时候回过头来想想，我又觉得，**似乎不是我选择了这条路，而是这条路选择了我。**
 
 万里长征的第一步算是走出去了，可是我未来的路在哪里，这份工作我又能做多久。目前的岗位是靠亲戚介绍的，如果我因为某些不可抗力失去了这份工作，我又是否能完全依靠自己的能力找到另一份工作呢？除了工作之外，我的心又该安置在何方，还是真的要一个一个城市这么一直流浪下去吗？
 
